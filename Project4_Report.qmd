@@ -23,7 +23,7 @@ Below is a table describing each of the variables in the dataset:
 | sex | Male / Female | 
 | cat1 | Primary Diagnosis: COPD, Multiple Organ System Failure (MOSF) w/Sepsis, MOSF w/Malignancy, CHF, Coma, Cirrhosis, Lung Cancer, Colon Cancer |
 | cat2 | Secondary Diagnosis: MOSF w/Sepsis, Coma, MOSF w/Malignancy, Lung Cancer, Cirrhosis, Colon Cancer |
-| ca | yes = Cancer localized, no = metastatic |
+| ca | yes = Cancer localized, no/Metastatic = metastatic |
 | death | Death within 30 days after hospital admission |
 | pafi1 | PaO2 / F102 ratio |
 | wtkilo1 | Weight |
